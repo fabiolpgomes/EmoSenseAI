@@ -1,0 +1,7 @@
+{
+  "name": "EmoSense AI",
+  "description": "Análise de sentimentos em tempo real usando a câmera e inteligência artificial Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
